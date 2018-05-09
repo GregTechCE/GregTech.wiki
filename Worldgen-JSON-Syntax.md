@@ -11,6 +11,25 @@ Each world gen definition config consists of following parts:
 * filler - defines structure of blocks generated in this vein, their layout and types. For more information, see below,
 * generator - defines shape of vein, it's minimal and maximal sizes, special generation flags.
 
-# Biome
+# Biome Modifiers
+
+Biome modifiers are specified in biome_modifiers root field and aims to provide different vein weight values for different biomes or biome dictionary tags.
+Biome modifier structure as follows:
+`
+"biome_modifier": {
+    "type": "biome_map", # specifies that entries below are map of biome name to it's weight modifier
+    "minecraft:extreme_hills": 50, #50 will be added to vein weight in extreme hills biome. minecraft: is optional for vanilla biomes, but specifies modid of biome adder for biomes from other mods.
+    "minecraft:ocean": -500 #500 will be subtracted from vein weight in ocean. If vein weight is less or equal to 500, vein will not be generated at all in ocean biome.
+}
+`
+
+`
+"biome_modifier": {
+    "type": "biome_dictionary" #specifies that entries belos are map of biome dictionary tag name to it's weight modifier. Biome tags can be added both by minecraft forge or mods. Every biome has at least one tag.
+    "WET": 100, #100 will be added to vein weight if it's generated in biome tagges as wet.
+    "RIVER": 200 #200 will be added if biome is tagged as river biome. If it is also tagged as wet, which is true for almost all river biomes, 300 will be added to weight in total.
+}
+`
+
 
 
