@@ -41,5 +41,14 @@ Biome modifier structure as follows:
 }
 ```
 
-
-
+#Dimension Filter
+Dimensions filter decides in which dimensions this ore vein should generate and in which it shouldn't.
+Generally it is dimension whitelist, but may also act like blacklist using pattern matching.
+It is defined as **json array** of string values.
+Following string values are allowed:
+* "is_surface_world" - allows generation in any surface world
+* "is_nether" - allows generation in any nether world
+* "name:some_world" - allows generation in dimension with name "some_world",
+* "provider_class:WorldProviderMars" - allows generation in all dimension which provider class simple name is "WorldProviderMars" (galacticraft mars)
+* "name:*[regex] - allows generation in all dimension which names match supplied regex [regex]. All symbols after first '*' is interpreted as regex definition.
+* "provider_class:*[regex] - allows generation in all dimension which provider class matches supplied regex [regex]. All symbols after first '*' is interpreted as regex definition.
