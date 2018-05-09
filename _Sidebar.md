@@ -4,3 +4,4 @@ Worldgen:
 * [World Generator Types](https://github.com/GregTechCE/GregTech/wiki/World-Generator-Types)
 * [Worldgen Filler](https://github.com/GregTechCE/GregTech/wiki/Worldgen-Filler)
 * [Worldgen Block Supplier](https://github.com/GregTechCE/GregTech/wiki/Worldgen-Block-Supplier)
+* [Worldgen Block Filter](https://github.com/GregTechCE/GregTech/wiki/Worldgen-Block-Filter)
