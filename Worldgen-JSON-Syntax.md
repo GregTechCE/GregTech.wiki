@@ -1,3 +1,5 @@
+# Root config structure
+
 Each world gen definition config consists of following parts:
 * weight - weight of this ore definition compared to other veins. The higher this value, the more this veins occurs in place of other ore veins. Completely custom, any positive integer values are allowed.
 * density - defines relation of amount of ore blocks in vein to it's total size. Ranges in (0;1] decimal. The more it is, the more ore blocks this vein contains in it's shape.
@@ -8,5 +10,7 @@ Each world gen definition config consists of following parts:
 * dimension_filter (optional) - defines filter of dimensions in which this ore vein is allowed to generate. By default, this vein will generate in all surface worlds. For more information, see below. 
 * filler - defines structure of blocks generated in this vein, their layout and types. For more information, see below,
 * generator - defines shape of vein, it's minimal and maximal sizes, special generation flags.
+
+# Biome
 
 
