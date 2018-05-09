@@ -17,9 +17,14 @@ Biome modifiers are specified in biome_modifiers root field and aims to provide 
 Biome modifier structure as follows:
 `
 "biome_modifier": {
-    "type": "biome_map", # specifies that entries below are map of biome name to it's weight modifier
-    "minecraft:extreme_hills": 50, #50 will be added to vein weight in extreme hills biome. minecraft: is optional for vanilla biomes, but specifies modid of biome adder for biomes from other mods.
-    "minecraft:ocean": -500 #500 will be subtracted from vein weight in ocean. If vein weight is less or equal to 500, vein will not be generated at all in ocean biome.
+    //specifies that entries below are map of biome name to it's weight modifier
+    "type": "biome_map",
+    //50 will be added to vein weight in extreme hills biome. minecraft: is optional for vanilla biomes
+    //but specifies modid of biome adder for biomes from other mods.
+    "minecraft:extreme_hills": 50, 
+    //500 will be subtracted from vein weight in ocean. If vein weight
+    //is less or equal to 500, vein will not be generated at all in ocean biome.
+    "minecraft:ocean": -500  
 }
 `
 
