@@ -26,7 +26,9 @@ Biome modifier structure as follows:
 `
 "biome_modifier": {
     "type": "biome_dictionary" #specifies that entries belos are map of biome dictionary tag name to it's weight modifier. Biome tags can be added both by minecraft forge or mods. Every biome has at least one tag.
+
     "WET": 100, #100 will be added to vein weight if it's generated in biome tagges as wet.
+
     "RIVER": 200 #200 will be added if biome is tagged as river biome. If it is also tagged as wet, which is true for almost all river biomes, 300 will be added to weight in total.
 }
 `
