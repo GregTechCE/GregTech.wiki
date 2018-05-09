@@ -4,3 +4,5 @@ On first run, GT will copy it's internal worldgen definitions into config/gregte
 
 Each JSON file describes one worldgen definition. Usually, it's ore vein, oil source, or stone formation.
 However, you are free to do any world generations with this system.
+
+For more information about worldgen config structure, see [Worldgen-JSON-Syntax](https://github.com/GregTechCE/GregTech/wiki/Worldgen-JSON-Syntax)
