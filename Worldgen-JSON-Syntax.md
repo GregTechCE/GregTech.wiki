@@ -15,6 +15,9 @@ Each world gen definition config consists of following parts:
 # Biome Modifiers
 
 Biome modifiers are specified in biome_modifiers root field and aims to provide different vein weight values for different biomes or biome dictionary tags.
+It is advised to use biome dictionary tags for better compatibility with other biome-adding mods.
+[List of default biome dictionary tags with their descriptions](https://github.com/MinecraftForge/MinecraftForge/blob/1.12.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java)
+
 Biome modifier structure as follows:
 ```
 "biome_modifier": {
