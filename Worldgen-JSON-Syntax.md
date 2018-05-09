@@ -15,7 +15,7 @@ Each world gen definition config consists of following parts:
 
 Biome modifiers are specified in biome_modifiers root field and aims to provide different vein weight values for different biomes or biome dictionary tags.
 Biome modifier structure as follows:
-`
+```
 "biome_modifier": {
     //specifies that entries below are map of biome name to it's weight modifier
     "type": "biome_map",
@@ -26,7 +26,7 @@ Biome modifier structure as follows:
     //is less or equal to 500, vein will not be generated at all in ocean biome.
     "minecraft:ocean": -500  
 }
-`
+```
 
 `
 "biome_modifier": {
