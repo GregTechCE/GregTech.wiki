@@ -1,0 +1,6 @@
+GregTech CE uses JSON configurations to control it's world generation. It's CubicChunks compatible and fully configurable by users who want to make adjustments for their packs.
+
+On first run, GT will copy it's internal worldgen definitions into config/gregtech/worldgen. After that, you are free to change, modify or remove them whatever you like.
+
+Each JSON file describes one worldgen definition. Usually, it's ore vein, oil source, or stone formation.
+However, you are free to do any world generations with this system.
