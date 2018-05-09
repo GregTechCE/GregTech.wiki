@@ -6,8 +6,8 @@ General structure of filler would be:
     additional filler-specific arguments
 }
 ```
-#Available Filler Types:
-##Simple
+# Available Filler Types:
+## Simple
 Entire definition is filled with same block supplier, distance from vein center doesn't matter.
 Additional Arguments:
 "value" - specifies block supplier used for entire vein generation.
