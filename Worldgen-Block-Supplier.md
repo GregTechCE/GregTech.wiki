@@ -6,6 +6,7 @@ Block Supplier definition can be string, in which case allowed values are:
 * block:block_name - supplies block with given block_name (string id, example: `minecraft:glass`). Default state of specified block is used (i.e without any metadata). For example, for stone block, it will supply default stone.
 * ore:material or small_ore:material - supplies normal or small gregtech ore for specified material (example: `titanium`. Specified material is material name of any dust material gregtech defines. Supplied ore will have stone type determined via block that was replaced, i.e ore that was generated in granite will have granite as background.
 * ore_dict:ore_dictionary_tag - supplies first block that matches given ore dictionary tag "ore_dictionary_tag". It's state that was registered in ore dictionary will be used.
+* fluid:fluid_name - supplies still fluid block of fluid with name fluid_name.
 
 Block Supplier definition can be object, in which case allowed values are:
 #Object Definitions of Block Supplier (Complex Suppliers):
