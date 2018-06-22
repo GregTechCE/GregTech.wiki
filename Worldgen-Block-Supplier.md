@@ -9,7 +9,9 @@ Block Supplier definition can be string, in which case allowed values are:
 * fluid:fluid_name - supplies still fluid block of fluid with name fluid_name.
 
 Block Supplier definition can be object, in which case allowed values are:
+
 #Object Definitions of Block Supplier (Complex Suppliers):
+
 ##Block State Supplier
 This supplier allows you to describe blockstate of given block with all of it's properties values.
 Attributes required:
