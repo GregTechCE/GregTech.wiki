@@ -14,4 +14,4 @@ Q: Can I use this in a modpack?
 A: Yes, as long as you do not claim you created the mod.
 
 Q: Where is CraftTweaker documentation?  
-A: I dunno, bother @TheEmosewaPixel#1607 
+A: Ask on the discord, someone will help you.
