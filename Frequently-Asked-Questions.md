@@ -14,4 +14,4 @@ Q: Can I use this in a modpack?
 A: Yes, as long as you do not claim you created the mod.
 
 Q: Where is CraftTweaker documentation?  
-A: Ask on the discord, someone will help you.
+A: https://crafttweaker.readthedocs.io/en/latest/#Mods/GregTechCE/GregTechCE/ or ask on the discord.
