@@ -21,20 +21,25 @@ Material flags can be applied either on construction of Material (not available 
 
 ### API
 Creating material with Flags on construction:
+
     IngotMaterial AnnealedCopper = new IngotMaterial(87, "annealed_copper", 0xFF7814, MaterialIconSet.SHINY, 2, of(new MaterialStack(Copper, 1)), GENERATE_PLATE | GENERATE_ROD | GENERATE_BOLT_SCREW | GENERATE_LONG_ROD | GENERATE_GEAR | GENERATE_FOIL | GENERATE_FINE_WIRE | MORTAR_GRINDABLE);
 
 Applying flags later:
+
     IngotMaterial AnnealedCopper = new IngotMaterial(87, "annealed_copper", 0xFF7814, MaterialIconSet.SHINY, 2, of(new MaterialStack(Copper, 1)));
     AnnealedCopper.addFlag(GENERATE_PLATE | GENERATE_ROD | GENERATE_BOLT_SCREW | GENERATE_LONG_ROD | GENERATE_GEAR | GENERATE_FOIL | GENERATE_FINE_WIRE | MORTAR_GRINDABLE);
 
 ### CraftTweaker
 Applying flags later:
+
     val specialCopper = MaterialRegistry.createIngotMaterial(500, "special_copper", 0xFF7814, "shiny", 2);
     specialCopper.addFlags(["GENERATE_PLATE","GENERATE_ROD","GENERATE_BOLT_SCREW","GENERATE_LONG_ROD","GENERATE_GEAR","GENERATE_FOIL","GENERATE_FINE_WIRE","MORTAR_GRINDABLE"]);
 
 ## Flag Table
 |ID|Name|Description|Notes|Owner class|
 |-|-|-|-|-|
+|9|GENERATE_PLASMA|Material will generate Plasma fluid||FluidMaterial
+|10|STATE_GAS|Material is of gaseous state|Air for example|FluidMaterial
 |11|GENERATE_ORE|Ores for this material will be generated||DustMaterial
 |12|GENERATE_PLATE|Material will generate Plate|Recipe will be generated in Bending Machine for Ingot Material in Compressor for Dust Material and in Cutting Saw if Material has block form|DustMaterial
 |13|NO_WORKING|Material can be worked only by smashing or smelting||DustMaterial
@@ -44,4 +49,12 @@ Applying flags later:
 |17|SMELT_INTO_FLUID|Material can be smelted to to fluid|This will generate fluid for it|DustMaterial
 |18|EXCLUDE_BLOCK_CRAFTING_RECIPES|Material will not create extruding and alloy smelting recipes via SHAPE_EXTRUDING/MOLD_BLOCK|This supersedes EXCLUDE_BLOCK_CRAFTING_BY_HAND_RECIPES|DustMaterial
 |19|EXCLUDE_PLATE_COMPRESSOR_RECIPE|Material will not generate recipe for Plate like item in Compressor|Example is Paper which does not recipe for Chad to Paper as Wood Pulp to Wood Plank has|DustMaterial
+|25|GENERATE_FOIL|Material will generate Foil||IngotMaterial
+|26|GENERATE_BOLT_SCREW|Material will generate Bolt and Screw||IngotMaterial
+|27|GENERATE_RING|Material will generate Ring||IngotMaterial
+|28|GENERATE_SPRING|Material will generate Spring||IngotMaterial
+|34|CRYSTALLISABLE|Material will generate Autoclave recipe from dust to gem||GemMaterial
+|37|GENERATE_LENSE|Material will generate Lens||GemMaterial
+|38|HIGH_SIFTER_OUTPUT|Whether this Material should produce more output in Sifter||GemMaterial
+|44|GENERATE_FLUID_BLOCK|Whether this Material should have place-able fluid block||FluidMaterial
 |46|EXCLUDE_BLOCK_CRAFTING_BY_HAND_RECIPES|Material will not create Shapeless recipes for dust to block and vice versa||DustMaterial
