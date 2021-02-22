@@ -10,6 +10,8 @@ Each world gen definition config consists of following parts:
 * dimension_filter (optional) - defines filter of dimensions in which this ore vein is allowed to generate. By default, this vein will generate in all surface worlds. For more information, see below. 
 * generation_predicate (optional) - defines block states which are allowed to be replaced by this vein (formally, all blocks in which this vein can generate). By default, it generates in stones blocks. For more information, see wiki page about worldgen filters.
 * surface_stone_material (optional) - specifies metal material name which stones will be generated on surface to indicate this vein's existence nearby. By default, stones are not generated.
+* name (optional) - name shown on JEI Ore Generation page, long name will be cut off
+* description (optional) - description shown for selected ore on JEI Ore Generation page, long descriptions will be split to multiple lines
 
 * filler - defines structure of blocks generated in this vein, their layout and types. For more information, see wiki page about worldgen fillers.
 * generator - defines shape of vein, it's minimal and maximal sizes, special generation flags. For more information, see about worldgen generators.
