@@ -13,6 +13,7 @@ Each world gen definition config consists of following parts:
 * vein_populator (optional) - The new method of specifying surface rocks or surface blocks to indicate that a vein has spawned nearby. See below for more information.
 * name (optional) - name shown on JEI Ore Generation page, long name will be cut off
 * description (optional) - description shown for selected ore on JEI Ore Generation page, long descriptions will be split to multiple lines
+* count_as_vein - If the provided vein counts as a vein for purposes of limiting the number of veins per section. This is mostly used for Oil Fluid Springs, and material blobs, such as Basalt or Marble.
 
 * filler - defines structure of blocks generated in this vein, their layout and types. For more information, see wiki page about worldgen fillers.
 * generator - defines shape of vein, it's minimal and maximal sizes, special generation flags. For more information, see about worldgen generators.
