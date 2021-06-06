@@ -9,12 +9,49 @@ Each world gen definition config consists of following parts:
 * biome_modifier (optional) - defines map of weight modifier applied to this ore weight if given biome or biome tag is encouraged. If weight value plus this modifier for biome is below or equal to zero, vein will not be generated. By default, biome doesn't affect weight of this vein. For more information, see below.
 * dimension_filter (optional) - defines filter of dimensions in which this ore vein is allowed to generate. By default, this vein will generate in all surface worlds. For more information, see below. 
 * generation_predicate (optional) - defines block states which are allowed to be replaced by this vein (formally, all blocks in which this vein can generate). By default, it generates in stones blocks. For more information, see wiki page about worldgen filters.
-* surface_stone_material (optional) - specifies metal material name which stones will be generated on surface to indicate this vein's existence nearby. By default, stones are not generated.
+* surface_stone_material (optional) (deprecated) - specifies metal material name which stones will be generated on surface to indicate this vein's existence nearby. By default, stones are not generated. This method of adding surface stones is deprecated and should not be used.
+* vein_populator (optional) - The new method of specifying surface rocks or surface blocks to indicate that a vein has spawned nearby. See below for more information.
 * name (optional) - name shown on JEI Ore Generation page, long name will be cut off
 * description (optional) - description shown for selected ore on JEI Ore Generation page, long descriptions will be split to multiple lines
 
 * filler - defines structure of blocks generated in this vein, their layout and types. For more information, see wiki page about worldgen fillers.
 * generator - defines shape of vein, it's minimal and maximal sizes, special generation flags. For more information, see about worldgen generators.
+
+# Vein Populator
+Vein Populators are the new system of specifying what surface indicators should be used to indicate the existence of a nearby vein. With this method, surface rocks, as in the old system, or surface blocks, a new addition that allows for the use of blocks, can be used to inform the player of nearby veins.
+
+The vein populator structure is as follows
+```
+  "vein_populator": {
+    "type": "surface_rock",
+    "material": "apatite"
+  }
+```
+
+This will create a surface rock for the vein with the material of apatite. 
+
+For surface blocks, the structure is
+```
+"vein_populator": {
+  "type": "surface_block",
+  "block": {
+    "block": "",
+    "type": ""
+  }
+}
+```
+Where `block` in the `block` json object is the block name and `type` is the blockstate. If the blockstate is not applicable, then this line can be removed.
+
+For an example of this Surface Block Structure, see this definition from FTB:Interactions, which used a flower from the Plants mod as the vein surface block
+```
+"vein_populator": {
+  "type": "surface_block",
+  "block": {
+    "block": "plants2:cosmetic_1",
+    "type": "alliaria_p"
+  }
+}
+```
 
 # Biome Modifiers
 
