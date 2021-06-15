@@ -5,3 +5,4 @@ Worldgen:
 * [Worldgen Filler](https://github.com/GregTechCE/GregTech/wiki/Worldgen-Filler)
 * [Worldgen Block Supplier](https://github.com/GregTechCE/GregTech/wiki/Worldgen-Block-Supplier)
 * [Worldgen Block Filter](https://github.com/GregTechCE/GregTech/wiki/Worldgen-Block-Filter)
+* [Naming Dimensions in JEI](https://github.com/GregTechCE/GregTech/wiki/Naming-Dimensions-in-JEI)
