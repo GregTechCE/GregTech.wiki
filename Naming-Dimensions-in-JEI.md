@@ -14,7 +14,7 @@ The structure of the dimensions.json file is very simple, and is as follows
 ```
 
 In this structure is:
-- `dimID` is the dimension ID in numerical form. This can be obtained by loading the game and running the commend `/forge dimensions` if you are unsure of the number.
+- `dimID` is the dimension ID in numerical form. This can be obtained by loading the game and running the command `/forge dimensions` if you are unsure of the number.
 - `dimName` is the String name that you want to apply to the dimension in the JEI Ore Generation Page
 
 To add more entries, simply add a comma after the first entry and add the additional entries. The final entry should not be followed by a comma.
