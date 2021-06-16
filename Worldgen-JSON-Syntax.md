@@ -19,7 +19,14 @@ Each world gen definition config consists of following parts:
 * generator - defines shape of vein, it's minimal and maximal sizes, special generation flags. For more information, see about worldgen generators.
 
 # Vein Populator
-Vein Populators are the new system of specifying what surface indicators should be used to indicate the existence of a nearby vein. With this method, surface rocks, as in the old system, or surface blocks, a new addition that allows for the use of blocks, can be used to inform the player of nearby veins.
+Vein Populators are the new system of generating vein indicators or Fluid Springs
+
+With this method, surface rocks and surface blocks can be generated to inform the player of nearby veins.
+
+In addition, Geysers of Fluid can be generated in world.
+
+## Surface Rocks
+A surface rock is a small deposit of material located on the surface above and/or nearby an existing vein in the world
 
 The vein populator structure is as follows
 ```
@@ -30,6 +37,9 @@ The vein populator structure is as follows
 ```
 
 This will create a surface rock for the vein with the material of apatite. 
+
+## Surface Blocks
+Similar to a surface rock, a surface block is something that is generated to indicate a nearby vein, but instead of being a small pile of material, this vein populator generates a specified block to mark the vein.
 
 For surface blocks, the structure is
 ```
@@ -53,6 +63,19 @@ For an example of this Surface Block Structure, see this definition from FTB:Int
   }
 }
 ```
+
+## Fluid Springs
+Fluid Springs are geysers of Fluid that generate in world for players to pump and collect.
+
+The Structure for these features is:
+```
+"vein_populator": {
+  "type": "fluid_spring",
+  "chance": 0.40
+}
+```
+The `chance` field indicates the chance for the Fluid Spring to spawn.
+The fluid type itself is specified later on in the `filler` section of the generation file.
 
 # Biome Modifiers
 
