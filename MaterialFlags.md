@@ -35,6 +35,8 @@ Applying flags later:
     val specialCopper = MaterialRegistry.createIngotMaterial(500, "special_copper", 0xFF7814, "shiny", 2);
     specialCopper.addFlags(["GENERATE_PLATE","GENERATE_ROD","GENERATE_BOLT_SCREW","GENERATE_LONG_ROD","GENERATE_GEAR","GENERATE_FOIL","GENERATE_FINE_WIRE","MORTAR_GRINDABLE"]);
 
+This must be done in a file with a special crafttweaker loader, `#loader gregtech` at the top of the file.
+
 ## Flag Table
 Flags with ID 0 to 3 (included) are not applicable to Materials they are shown only for completion. Some flags are marked **Not implemented** as they lack any implementation even if flag is used.
 
