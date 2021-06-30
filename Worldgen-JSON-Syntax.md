@@ -48,10 +48,14 @@ For surface blocks, the structure is
   "block": {
     "block": "",
     "type": ""
-  }
+  },
+  "min_amount": ,
+  "max_amount":
 }
 ```
 Where `block` in the `block` json object is the block name and `type` is the blockstate. If the blockstate is not applicable, then this line can be removed.
+
+Min amount and max amount are used to specify the number of surface blocks that will attempt to be placed over the vein. These values are optional, and if not specified will fall back to min_amount = 0 and max_amount = 2. When specifying these values in json, they should be entered as an Integer number.
 
 For an example of this Surface Block Structure, see this definition from FTB:Interactions, which used a flower from the Plants mod as the vein surface block
 ```
